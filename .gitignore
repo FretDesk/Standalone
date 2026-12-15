@@ -1,0 +1,9 @@
+/Windows/bin/
+/Windows/obj/
+/Windows/Standalone.html
+/Windows/fixtures.json
+/build/
+/tests/Updater/bin/
+/tests/Updater/obj/
+/node_modules/
+/.vs/

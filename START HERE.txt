@@ -1,0 +1,89 @@
+FretDesk Standalone 1.2.0   /   Windows x64
+
+WHAT YOU NEED
+A compatible controller, a Windows x64 PC with Microsoft Edge WebView2
+Runtime, and Stage Tour. Connect the cable, receiver or adapter your
+controller uses. FretDesk includes the .NET runtime. No game files or
+Steam settings need to change.
+
+Use a normal Windows account. Get the ZIP from
+https://github.com/FretDesk/Standalone/releases/latest
+The EXE has no Windows publisher certificate. Keep Windows protection
+enabled. The release includes SHA256SUMS.txt for checking your ZIP.
+
+GET PLAYING
+1. Extract the ZIP to its own folder outside the game. Close any older
+   FretDesk window. Connect your controller and release all controls.
+2. Open FretDesk Standalone.exe and choose Auto-detect. If several
+   devices match, pick yours. You can also search by model or USB ID,
+   then select the connected device, input source and mode.
+3. Click Test device to open Soundcheck. Press and release each control
+   once. Check that the right lane lights and the counter rises by one.
+   Try two controls together. Release both and check that both lanes
+   go dark. Choose End test. Soundcheck sends no mapped game keys.
+4. To fix a wrong button, click Learn next to the action and press the
+   control you want. Save bindings, then test it again. Check Gameplay
+   and Menu separately.
+5. Click Enable output, choose the starting set and confirm. Leave
+   FretDesk running and open Stage Tour normally. Join as the keyboard
+   player. Match the part and keyboard preset to your layout. Try solo
+   Practice before playing a song.
+
+UPDATES
+Open Updates at the top of the window. Notify me on startup is the
+default. FretDesk checks GitHub when you open it. Click Update available,
+then Download update, if you want the new version. Close FretDesk and
+use your usual shortcut to open the update. Save edits before exiting.
+
+Choose Download automatically to prepare new versions at startup.
+Manual checks only lets you use Check now whenever you want. All modes
+can still map controls offline. FretDesk verifies its own signed release
+checksums and keeps your saved layouts on this PC. If a check fails,
+the installed version stays usable. You can also extract a newer ZIP
+to a separate folder and open it there.
+
+CUSTOM CONTROLLER
+Use this when Windows sees your controller but no profile fits.
+- Click Custom controller below the controller list. Enter a name.
+  The optional USB ID is a label. You can leave it blank.
+- Choose the source that matches how Windows sees the device. Select
+  the mode for the part you want to play, then click Create.
+- Pick the connected device. Select Guided setup and follow the prompts.
+  Release each control before the next one. Skip leaves a binding as it
+  was. Use Leave unassigned for a control your device does not have.
+- Review your changes. Choose Save bindings, or Try in Soundcheck to
+  preview them. Save any temporary bindings before ending the test.
+- Export layout creates a JSON backup. Use Import to restore it.
+  A custom profile still needs a working Windows input source.
+
+IN STAGE TOUR
+F9     Switch between Gameplay and Menu. Switch back before a song.
+F10    Stop output. Return to FretDesk to enable it again.
+These shortcuts work while output is enabled and Stage Tour is in front.
+You can also use Switch set and Stop output in the app.
+
+QUICK FIXES
+- After Alt+Tab, bring Stage Tour back to the front, release all controls
+  and press again. Output pauses when you leave the game.
+- Buttons feel wrong or input stays silent? Stop output, quit FretDesk,
+  release all controls and reopen it. Select the right device, click
+  Refresh, run Soundcheck, choose End test and enable output again.
+- No hits in Soundcheck? Wake or pair the controller. Check the cable,
+  receiver, adapter mode and Windows port. Close other apps using a MIDI
+  port. Click Refresh. A listed receiver can be waiting for button data.
+- Disconnected during play? Reconnect the controller, confirm the port
+  and enable output again. Soundcheck can resume automatically.
+- Doubled notes? Stop output. Check for a second mapper, a duplicate
+  Steam translation or another player. Use one input path.
+- Soundcheck works but the game is silent? Check F9, the keyboard player
+  and game preset. End the test and confirm output. Run both apps at
+  the same normal privilege level. Return to Stage Tour.
+- No window? Look for another FretDesk window. If WebView2 is missing,
+  see the Microsoft download link in References.txt.
+
+COMPATIBILITY
+Compatibility testing covered 52 of the 92 profiles. All 92 passed
+simulated checks in this build. Some adapters are experimental, and
+their behavior can vary with firmware or output mode. Use Hardware.html
+to find the matching profile and Default bindings.csv to check actions.
+One device drives one keyboard player. Keyboard output is digital.

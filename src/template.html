@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>FretDesk Steam Input · Stage Tour</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <button class="open-list" data-do="list" aria-label="Controller list"><i data-icon="list"></i></button>
+  <div class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><path fill="currentColor" d="M1 24h5v12H1zM10 15h5v21h-5zM19 3h5v33h-5zM28 14h5v22h-5zM37 21h5v15h-5z"/></svg>FretDesk</div>
+  <span class="edition">Steam Input</span>
+  <nav>
+    <button data-do="guide" aria-label="Setup guide"><i data-icon="book"></i><span>Setup guide</span></button>
+    <button data-do="import" aria-label="Import"><i data-icon="upload"></i><span>Import</span></button>
+    <button data-do="export" aria-label="Export layout" class="primary"><i data-icon="download"></i><span>Export layout</span><i data-icon="down"></i></button>
+  </nav>
+  <input type="file" id="file" accept=".json" hidden>
+</header>
+<div class="workbench">
+  <div id="shade" hidden></div>
+  <aside aria-label="Controllers">
+    <div class="filters">
+      <h2>Controllers <span id="count">92</span><button class="open-list" data-do="closeList" aria-label="Close list"><i data-icon="close"></i></button></h2>
+      <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="Search name or USB ID" aria-label="Search name or USB ID" autocomplete="off"></label>
+      <select aria-label="Category" id="category">
+        <option value="">All categories</option><option>Guitars</option><option>Drums</option><option>Arcade</option><option>MIDI drums</option>
+        <option value="drafts">My drafts</option><option value="custom">Custom controllers</option><option value="reference">Reference only</option>
+      </select>
+    </div>
+    <div id="controllers"></div>
+    <div class="custom"><button data-do="custom"><i data-icon="plus"></i>Custom controller</button></div>
+  </aside>
+  <main id="editor" tabindex="-1"></main>
+</div>
+<dialog id="popup" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast" hidden></div>
+<script>const catalog=/*DATA*/;</script>
+<script>/*MAPPER*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Preserve byte-for-byte source inputs across Windows and Unix checkouts.
+# The published catalog checksums include the original line endings.
+/src/** -text
+/Windows/** -text
+/docs/** -text
+/tests/** -text
+/*.js -text
+/*.ps1 -text
+/*.txt -text
+/global.json -text

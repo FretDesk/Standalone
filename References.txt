@@ -1,0 +1,80 @@
+FretDesk Standalone   |   Input references
+
+The app runs offline. The following links are optional reading.
+
+Setup and runtime
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+
+Profile sources
+Hardware.html and Hardware.csv list the reference for each of the 92
+profiles. The profiles include receiver and adapter variants. The keyboard
+targets follow Stage Tour's keyboard layouts. The publisher's hardware
+list describes device families and does not certify this application.
+https://stagetour.com/pages/hardware-compatibility
+
+Receiver data and report layouts
+https://github.com/TheNathannator/PlasticBand-Unity/tree/14a30ec79c2d41a617ff146985a1c9a082ed9ba1/Packages/com.thenathannator.plasticband/PlasticBand/Devices
+https://github.com/mdqinc/SDL_GameControllerDB
+https://github.com/TheNathannator/RB4InstrumentMapper
+https://github.com/TheNathannator/RB4InstrumentMapper/issues/80
+
+Windows controller and keyboard interfaces
+https://learn.microsoft.com/en-us/windows/win32/xinput/xinput-and-controller-subtypes
+https://learn.microsoft.com/en-us/windows/win32/api/xinput/nf-xinput-xinputgetcapabilities
+https://learn.microsoft.com/en-us/gaming/gdk/docs/reference/input/gameinput/functions/gameinputcreate
+https://docs.xbox.com/reference/input/gameinput/interfaces/igameinputreading/methods/igameinputreading_getrawreport
+https://learn.microsoft.com/en-us/windows/win32/api/winreg/nf-winreg-regoverridepredefkey
+https://learn.microsoft.com/en-us/windows/win32/devio/dbt-devnodes-changed
+https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput
+https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-createwaitabletimerexw
+
+Guitar adapters and controller diagrams
+ELECOM JC-W01U
+https://www.elecom.co.jp/global/download/manual/pdf/20220830_MSC-JC-W01U_ver.111.pdf
+ELECOM JC-P301U
+https://www.elecom.co.jp/support/manual/peripheral/gamepad/JC-P301USeries.pdf
+raphnet PSX to USB
+https://www.raphnet-tech.com/products/psx_to_usb/
+RetroCultMods V3 and Revival
+https://wiki.retrocultmods.com/adapters/v3-adapter/
+https://wiki.retrocultmods.com/revivalkit/revkitoverview/
+Wii guitar report layout
+https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/WiimoteEmu/Extension/Guitar.h
+PlayStation guitar fret definitions
+https://github.com/madsci1016/Arduino-PS2X/blob/master/PS2X_lib/PS2X_lib.h#L116-L137
+DualSense and DUALSHOCK 4 connection guides
+https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/
+https://www.playstation.com/en-gb/support/hardware/ps4-pair-dualshock-4-wireless-with-pc-or-mac/
+
+MIDI module manuals and note charts
+Roland TD-1, TD-02, TD-07, TD-17, TD-25 and TD-27
+https://static.roland.com/assets/media/pdf/TD-1_eng01_W.pdf#page=10
+https://static.roland.com/assets/media/pdf/TD-02_eng01_W.pdf#page=19
+https://support.roland.com/hc/en-us/articles/24553430488091-TD-07-Default-MIDI-Note-Map
+https://support.roland.com/hc/en-us/articles/39437363160987-TD-17KV-Default-MIDI-Note-Map
+https://support.roland.com/hc/en-us/articles/115000201706-TD-25-Default-MIDI-Note-Number-Map
+https://support.roland.com/hc/en-us/articles/4407474950811-TD-27-Default-MIDI-Note-Map
+
+Yamaha DTX400, DTX402 and DTX502 families
+https://data.yamaha.com/files/download/other_assets/6/328196/dtx400k430k450k_en_mr_a0.pdf#page=8
+https://data.yamaha.com/files/download/other_assets/8/1181128/dtx402k_432k_452k_en_rm_a0.pdf#page=2
+https://data.yamaha.com/files/download/other_assets/9/329779/dtx502_en_rm_a0.pdf#page=11
+
+Alesis Nitro, Nitro Max, Nitro Pro and Surge
+https://www.alesis.com/rscdn/1886/documents/Nitro%20Drum%20Module%20-%20User%20Guide%20-%20v1.2.pdf#page=38
+https://www.alesis.com/rscdn/2102/documents/Nitro%20Max%20Drum%20Module%20-%20User%20Guide%20-%20v1.1.pdf#page=25
+https://cdn.inmusicbrands.com/alesis/DoC/nitro/nitrop/Nitro%20Pro%20Drum%20Module%20-%20User%20Guide%20-%20v1.2.pdf#page=19
+https://www.alesis.com/rscdn/1864/documents/Surge%20Drum%20Module%20-%20User%20Guide%20-%20v1.2.pdf#page=38
+
+Player reports
+Players reported success with Xbox One RB4 guitars, Wii guitars, raphnet
+adapters, Guitar Hero III (GH3) guitars and Alesis drum kits. Reports
+apply to the individual setups players tried. The 1.2.0 checks used
+simulated inputs. Use Soundcheck to verify the controls on your device.
+
+Bundled runtime components
+Microsoft .NET 10 and Windows Desktop
+HidSharp 2.6.4
+Microsoft.Web.WebView2 1.0.4370.26
+Their license files accompany this release in the Licenses folder.

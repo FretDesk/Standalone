@@ -2,7 +2,7 @@
 
 **Play Stage Tour with the controller you already own.** FretDesk maps one connected instrument to the game's keyboard controls. It runs alongside Stage Tour on Windows and leaves your game folder and Steam settings alone.
 
-**[Download for Windows x64](https://github.com/FretDesk/Standalone/releases/latest)** · [Illustrated setup guide](FretDesk%20guide.pdf) · [Controller list](Hardware.csv) · [Get help](https://github.com/FretDesk/Standalone/issues)
+**[Download for Windows x64](https://github.com/FretDesk/Standalone/releases/latest)** · [Illustrated setup guide](FretDesk%20guide.pdf) · [Controller list](Hardware.csv) · [Source and build instructions](BUILDING.md) · [Get help](https://github.com/FretDesk/Standalone/issues)
 
 ![FretDesk Standalone showing a custom guitar, its inputs and Stage Tour keys](images/01-Guitar.png)
 
@@ -72,6 +72,10 @@ Updates come only from this repository. The app verifies the signed checksums, Z
 **Coming from the 1.1.0 preview?** Download and extract 1.2.0 once. Open the new executable and update any shortcut you made. Your existing layouts carry over on the same Windows account. The built-in updater handles future versions.
 
 ![The Updates panel with Notify me on startup selected](images/07-Updates.png)
+
+## Source code
+
+The [Windows application](Windows/), [controller mappings and interface](src/) and [automated tests](tests/) for **1.2.0** are available here. [Download the source ZIP](https://github.com/FretDesk/Standalone/archive/refs/heads/main.zip) or clone this repository. The [build guide](BUILDING.md) explains how to compile the app and compare its executable with the published version.
 
 ## Help
 
